@@ -1,0 +1,48 @@
+#uprewt (mart of Wenturkg
+IN RE :
+ORDER AMENDING
+SCR 3.130(7.03)-ATTORNEYS' ADVERTISING COMMISSION
+2003-1
+(1)Thereshallbe createdanAttorneys'AdvertisingCommission whichshallperform
+suchfunctionsinregulatinglawyeradvertisingasprescribedintheseRules.
+(2)The Commission shallconsistofnine(9)personsappointedby thePresidentand
+approvedby theBoard.Each Commission member shallbeappointedforatermofthreeyears,
+withtermssoestablishedthatthetermsoftheCommission members shallbe staggered.
+Vacanciesforunexpiredtermsshallbefilledinthesame manner asoriginalappointees,butthe
+appointeesshallholdofficeonlytotheendoftheunexpiredterm.No member may servemore
+thantwo (2)termsinsuccession,andmay beremoved atanytimeby amajorityvoteofthe
+Board.
+(3)Each Commission member shallbeacitizenoftheUnitedStatesandlicensedto
+practicelawintheCourtsoftheCommonwealth .
+(4)The Commission shallbeprovidedwithsufficientadministrativeassistancefromthe
+Directorasfromtimetotimemay be required.
+(5)The Commission shallhavegeneralresponsibilitiesfortheimplementationofthis
+Rule.IndischargingitsresponsibilitiestheCommission shallhaveauthorityto:
+(a)Issueandpromulgateregulationsandsuchformsasmay benecessary,
+subjecttopriorapprovalbytheBoard.Each member oftheAssociationshall
+begivenatleastsixty(60)daysadvancenoticeofanyproposedregulations
+andanopportunitytocomment thereon.Noticemay be givenby publication
+inthejournaloftheKentuckyBarAssociation.
+(b)ReporttotheBoardatitslastmeetingprecedingtheAnnual Conventionof
+theAssociation,andotherwiseasrequired,onthestatusofadvertisingwith
+suchrecommendationsorformsasadvisable.
+(c)DelegatetoanemployeeoftheKBA designatedby theDirectorofthe
+KentuckyBarAssociationtheauthoritytoapproveadvertisementson its
+behalfsubmittedpursuanttoRule7.05(2).
+
+(e)SeekoutviolationsoftheseRulesandresolvetheviolationsunderRule7.06(4).
+(6)The Commission shallprepareabudgetforthesucceedingyearandshallsubmitsame
+totheBoardofGovernorsforinclusionwiththebudgetoftheAssociation.
+(7)The Commission shallactuponadvertisementsinpanelsofthree(3)persons.A
+quorum toactupon anadvertisementshallconsistofnotfewerthantwo (2)members ofapanel.
+A quorum todo businessinmeetingsoftheentireCommission shallconsistofnotfewerthan
+fiveofitsmembers inattendance;provided,however,thatonemember, ora hearingofficer
+appointedby theCommission,may conducthearingsandinanemergencywhere aquorum is
+unavailableonemember may issueanoticeofproposeddisapprovalunderRule7.06.
+Allconcur.
+(d)Hold hearings,conductinvestigations,subpoenawitnessesanddocuments
+andadministeroathsordelegatethisauthoritytoaCommission member ora
+hearingofficerwho shallproceedinthename oftheCommission.
+ENTERED thisthe
+	
+dayofJanuary,2003.
