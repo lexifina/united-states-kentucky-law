@@ -1,0 +1,7 @@
+# § 113.50 NUDE OR NEARLY NUDE ACTIVITIES PROHIBITED.
+
+(A) No person shall perform or appear on the premises of any establishment licensed to sell wine, distilled spirits or malt beverages (hereafter "licensed premises") in such a manner or attire as to expose to public view of the patrons of the establishment at any time the bare female breast below a point immediately above the top of the areola, human genitals, pubic region or buttocks, or male genitals in a discernible, turgid state, even if completely and opaquely covered, or employ any device or covering intended to give the appearance of or to simulate male or female genitals, pubic region, buttocks or female breast below a point immediately above the top of the areola.
+
+(B) No licensee holding a license for the sale of wine, distilled spirits or malt beverages and no employee or agent of the licensee shall permit any person to perform or appear on its licensed premises in a manner or attire as to expose to public view of the patrons of the establishment at any time the bare female breast below a point immediately above the top of the areola, human genitals, pubic region or buttocks, or human or simulated male genitals in a discernible, turgid state, even if completely and opaquely covered, or permit any person to employ any device or covering intended to give the appearance of or to simulate male or female genitals, pubic region, buttocks or female breast below a point immediately above the top of the areola.
+
+(Lou. Metro Ord. No. 49-2003, approved 3-17-2003) Penalty, see § 113.99
