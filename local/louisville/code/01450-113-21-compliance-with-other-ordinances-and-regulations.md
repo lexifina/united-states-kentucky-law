@@ -1,0 +1,5 @@
+# § 113.21 COMPLIANCE WITH OTHER ORDINANCES AND REGULATIONS.
+
+No license shall be issued or renewed to any person for selling at retail or wholesale any alcoholic beverages at any premises or location where such business or associated activities are prohibited under, or are in violation or conflict with any regulation, including but not limited to signs, fire prevention and/or the zoning code and regulations of the Louisville Metro Government and any ordinance supplementary or amendatory to it, and any license issued in violation of this section shall be void. However, any person who held, relative to zoning and use, a Louisville Metro Government license for, and actually carried on thereunder, this business during or within the last month of the preceding license period may be granted a similar license by the Louisville Metro Government ABC Administrator, in the exercise of his or her sound discretion, for the same business at the same premises or location. Any zoning restrictions that may apply shall be noted on the license at the time of issuance.
+
+(Lou. Metro Ord. No. 49-2003, approved 3-17-2003)
