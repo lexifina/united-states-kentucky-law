@@ -1,0 +1,98 @@
+# 1998 Kentucky Acts, Chapter 72
+
+CHAPTER 72
+(HB 198)
+AN ACT relating to property taxes.
+Be it enacted by the General Assembly of the Commonwealth of Kentucky:
+Section 1.   KRS 132.020 is amended to read as follows:
+(1) An annual ad valorem tax for state purposes of thirty -one and one-half cents ($0.315) upon each one hundred
+dollars ($100) of value of all real property directed to be assessed for taxation, and one and one -half cents
+($0.015) upon each one hundred dollars ($100) of value of all privately -owned leasehold interests in industrial
+buildings, as defined under KRS 103.200, owned and financed by a tax -exempt governmental unit, or tax -
+exempt statutory authority under the provisions of KRS Chapter 103 directed to be assessed for taxation,
+except that the rate shall not apply to the proportion of value of the leasehold interest created through any
+private financing, and one and one -half cents ($0.015) upon each one hundred dollars ($100) of value of all
+tobacco directed to be assessed for taxation, and twenty -five cents ($0.25) upon each one hundred dollars
+($100) of value of all money in hand, shares of stock, notes, bon ds, accounts, and other credits, whether
+secured by mortgage, pledge, or otherwise, or unsecured, except as otherwise provided in subsection (2) of this
+section, and one and one-half cents ($0.015) upon each one hundred dollars ($100) of value of unmanufactured
+agricultural products, one-tenth of one cent ($0.001) upon each one hundred dollars ($100) of value of all farm
+implements and farm machinery owned by or leased to a person actually engaged in farming and used in his
+farm operations, one-tenth of one cent ($0.001) upon each one hundred dollars ($100) of value of all livestock
+and domestic fowl, one -tenth of one cent ($0.001) upon each one hundred dollars ($100) of value of all
+tangible personal property located in a foreign trade zone as designated under 19 U.S.C. Sec. 81, fifteen cents
+($0.15) upon machinery of individuals or corporations actually engaged in manufacturing, fifteen cents ($0.15)
+upon commercial radio, television and telephonic equipment directly used or associated with electronic
+equipment which broadcasts electronic signals to an antenna, fifteen cents ($0.15) upon property which has
+been certified as a pollution control facility as defined in KRS 224.01 -300, one -tenth of one cent ($0.001)
+upon property which has been certified as an alcohol production facility as defined in KRS 247.910, or as a
+fluidized bed energy production facility as defined in KRS 211.390, twenty -five cents ($0.25) upon each one
+hundred dollars ($100) of value of motor vehicles qualifying for permanent registratio n as historic motor
+vehicles under the provisions of KRS 186.043, and forty -five cents ($0.45) upon each one hundred dollars
+($100) of value of all other property directed to be assessed for taxation shall be paid by the owner or person
+assessed except as provided in subsection (2) of this section and KRS 132.030, 132.050, 132.200, 136.300,
+136.320, and other sections providing a different tax rate for particular property.
+(2) (a) An annual ad valorem tax for state purposes of one and one -half cents ($0.015) upon each one hundred
+dollars ($100) of value shall be paid upon the following classes of intangible personal properties, when
+the intangible personal properties have not acquired a taxable situs without this state:
+1. Accounts receivable, notes, bonds, credits, and any other intangible property rights arising out of
+or created in the course of regular and continuing business transactions substantially performed
+outside this state;
+2. Patents, trademarks, copyrights, and licensing or royalty agreements relating to these;
+3. Shares of capital stock of any affiliated company as defined in subsection (3) of this section and
+notes, bonds, accounts receivable, and all other intercompany intangible personal property due
+from the company; and
+4. Tobacco base allotments.
+(b) An annual ad valorem tax for state purposes of one -thousandth of one percent (0.001%) shall be paid
+upon money in hand, shares of stock, notes, bonds, accounts, credits, and other intangible assets,
+whether by mortgage, pledge, or otherwi se, or unsecured, of financial institutions, as defined in KRS
+136.500.
+
+
+(3) "Affiliated company" shall mean a parent corporation or subsidiary corporation, and any corporation
+principally engaged in business outside the United States in which the owner or the person assessed directly or
+indirectly owns or controls not less than ten percent (10%) of the outstanding voting stock.
+(4) With respect to the intangible properties taxed pursuant to subsection (2) of this section, no other ad valorem
+tax shall be levied by the state or any county, city, school, or other taxing district on the intangible properties,
+or directly or indirectly against the owner.
+(5) Thirty cents ($0.30) of the thirty-one and one-half cents ($0.315) state tax rate on real property and thirty cents
+($0.30) of the forty -five cents ($0.45) state tax on tangible personalty subject to local taxation shall be
+considered as local school district tax levies for purposes of computing any direct payments of state or federal
+funds to said districts as replacement for ad valorem taxes lost on property acquired by a governmental agency.
+Should the equivalency ever be less than thirty cents ($0.30), as certified by the Department of Education, the
+direct payments shall be reduced proportionately.
+(6) The provisions of subsection (1) of this section notwithstanding, the state tax rate on real property shall be
+reduced to compensate for any increase in the aggregate assessed value of real property to the extent that the
+increase exceeds the preceding y ear's assessment by more than four percent (4%). In any year in which the
+aggregate assessed value of real property is less than the preceding year, the state rate shall be increased to the
+extent necessary to produce the approximate amount of revenue that was produced in the preceding year from
+real property.
+(7) By July 1 each year, the cabinet shall compute the state tax rate applicable to real property for the current year
+in accordance with the provisions of subsection (5) of this section and certify the rate to the county clerks for
+their use in preparing the tax bills. If the assessments for all counties have not been certified by July 1, the
+cabinet shall, when either real property assessments of at least seventy -five percent (75%) of the total number
+of counties of the Commonwealth have been determined to be acceptable by the cabinet, or when the number
+of counties having at least seventy -five percent (75%) of the total real property assessment for the previous
+year have been determined to be accept able by the cabinet, make an estimate of the real property assessments
+of the uncertified counties and compute the state tax rate.
+(8) If the tax rate set by the cabinet as provided in subsection (6) of this section produces more than a four percent
+(4%) increase in real property tax revenues, the rate shall be adjusted in the succeeding year so that the
+cumulative total of each year's property tax revenue increase shall not exceed four percent (4%) per year.
+(9) The provisions of subsection (6) of this s ection notwithstanding, the assessed value of unmined coal certified
+by the cabinet after July 1, 1994, shall not be included with the assessed value of other real property in
+determining the state real property tax rate. All omitted unmined coal assessments made after July 1, 1994,
+shall also be excluded from the provisions of subsection (6) of this section. The calculated rate shall, however,
+be applied to unmined coal property and the state revenue shall be devoted to the program described in KRS
+146.550 through 146.570 except that four hundred thousand dollars ($400,000) of the state revenue shall be
+paid annually to the State Treasury and credited to the Coal Marketing and Export Council for the purpose of
+public education of coal-related issues.
+(10) Effective on or after January 1, 1990, an ad valorem tax for state purposes of five cents ($0.05) upon each one
+hundred dollars ($100) of value shall be paid upon goods held for sale in the regular course of business , which,
+on or after January 1, 1999, in cludes machinery and equipment held in a retailer's inventory for sale or
+lease originating under a floor plan financing arrangement;  and raw materials, which includes distilled
+spirits and distilled spirits inventory, and in -process materials, which includes distilled spirits and distilled
+spirits inventory, held for incorporation in finished goods held for sale in the regular course of business.
+(11) An ad valorem tax for state purposes of ten cents ($0.10) per one hundred dollars ($100) of assessed valu e
+shall be paid on the operating property of railroads or railway companies that operate solely within the
+Commonwealth.
+Approved March 17, 1998
