@@ -1,0 +1,5 @@
+# § 35.090 AUTHORIZATION TO PARTICIPATE.
+
+The Metro Government and each of the departments and agencies of the Metro Government for which separate pension and retirement systems have not been established are authorized to participate, in the County Employees Retirement System ("CERS") effective January 6, 2003. All eligible regular full-time officers and employees of the Metro Government and such departments and agencies are authorized and directed to comply with the statutory requirements of the County Employees Retirement System. Nothing contained herein shall be deemed to authorize or require participation in the County Employees Retirement System by those employees of the Department of Public Safety who are members of the Policemen's Retirement Fund of the City of Louisville or of the Louisville Firemen's Pension Fund (hereafter to be known as Louisville Firefighters Pension Fund).
+
+(1999 Lou. Code, § 36.001) (Lou. Ord. No. 93-1973, approved 6-29-1973; Lou. Metro Am. Res. Nos. 2, 4, 5, approved 1-9-2003)
