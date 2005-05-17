@@ -1,0 +1,5 @@
+# § 72.041 PARKING ON OFF-STREET FACILITY.
+
+It shall be a parking violation for the driver of a motor vehicle to park or abandon the vehicle or drive on or otherwise trespass on another’s property, or on an area developed as an off-street parking facility, without the consent of the owner, lessee, or person in charge of any such property or facility. If at any time a vehicle is parked, abandoned, or otherwise trespasses in violation of the provisions of this section, the Chief of Police, or a designee of the Chief, on written complaint of the owner, lessee, or person in charge, shall remove or cause to be removed the vehicle in accordance with the provisions of § 72.128.
+
+(1999 Lou. Code, § 75.13) (Lou. Ord. No. 268-1968, approved 11-13-1968; Lou. Am. Ord. No. 207-1988, approved 7-29-1988; Lou. Am. Ord. No. 230-1988, approved 8-17-1988; Lou. Am. Ord. No. 162-1990, approved 7-16-1990; Lou. Am. Ord. No. 163-1998, approved 8-4-1998; Lou. Am. Ord. No. 0126-2001, approved 10-12-2001; Lou. Metro Am. Ord. No. 64-2005, approved 5-17-2005) Penalty, see § 72.999
