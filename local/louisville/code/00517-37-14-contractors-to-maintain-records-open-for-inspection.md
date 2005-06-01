@@ -1,0 +1,9 @@
+# § 37.14 CONTRACTORS TO MAINTAIN RECORDS OPEN FOR INSPECTION.
+
+(A) All contractors and subcontractors affected by the terms of this subchapter shall keep full and accurate records covering all disbursements of wages to their employees to whom they are required to pay not less than the prevailing wages. Such records shall indicate the hours worked each day by each employee for his or her work in each classification. They shall be open to the inspection of and copying by the Mayor or successive office or his or her authorized representative at any reasonable time, and shall be in compliance with all regulations issued by the Mayor or successive office. These payroll records shall not be destroyed or removed from the Metro Government for one year following the completion of the improvement in connection with which they are made.
+
+(B) Each contractor and subcontractor subject to the provisions of this subchapter shall post and keep posted in a conspicuous place or places at the site of the construction work a copy or copies of prevailing rate of wages and working hours as prescribed in the contract with the Metro Government, showing the rates of wages prescribed and the working hours for each class of laborers, workmen, and mechanics employed by him or her in the work of constructing the public works provided for in the contract with the Metro Government.
+
+(C) Every employer shall permit the Mayor or successive office or his or her authorized agents to question any of his or her employees at the site of the public work and during work hours in respect to that wages paid, hours worked and duties of such employee or other employees.
+
+(1994 Jeff. Code, § 37A.05) (Jeff. Ord. 12-2002, adopted and effective 3-12-2002; Lou. Metro Am. Ord. No. 73-2005, approved 6-1-2005) Penalty, see § 37.19
