@@ -1,0 +1,6 @@
+# § 118.05 EXCEPTION FOR NATIONALLY ACCREDITED CERTIFICATE HOLDERS.
+
+Those persons who, at the time of application for a certificate to act as a certified food service manager, have attended and successfully completed a nationally-accredited program of instruction approved by the Conference for Food Protection and who hold a valid certificate issued by the certifying organization, shall not be required to attend the course of classroom instruction or take the qualifying examination as established by the Board under § 118.03(C) of this chapter provided that
+certificate issuance date is less than five years prior to the date of application. Such persons shall be issued a certificate to act as a certified food service manager upon application and such certification as the Board may require. Any certificate so issued shall be made to expire on the date five years after the issuance as indicated on the nationally accredited certification. However, in no event shall the certificate issued by the Board pursuant to this provision extend for a period beyond five years from the date of application.
+
+(1994 Jeff. Code, § 118.05) (Jeff. Ord. 11-1989, adopted and effective 5-31-1989; Lou. Metro Am. Ord. No. 121-2005, approved 8-24-2005) Penalty, see § 118.99
