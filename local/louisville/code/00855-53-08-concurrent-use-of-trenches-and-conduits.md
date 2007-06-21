@@ -1,0 +1,5 @@
+# § 53.08 CONCURRENT USE OF TRENCHES AND CONDUITS.
+
+Whenever the plans as approved by the Department require two or more applicants for conduits to use a common trench or space for conduits in any portion of any street, alley, or other place, all such applicants shall carry on work of construction at such points as nearly at the same time as may be directed by the Department so as to disturb the street, alley, or other public place at such point to the least degree possible. Any applicant refusing or failing, without an excuse satisfactory to the Department, to carry on his or her work of construction at such point at the time and in the manner directed by the Department shall be deemed to have waived any right to such trench, space, or conduit embraced in his or her application. Applicants will coordinate with other public service corporations to minimize the disruption to the public caused by work being done on a street, alley, or public place.
+
+(1999 Lou. Code, § 50.07) (Lou. Metro Am. Ord. No. 112-2007, approved 6-21-2007) Penalty, see § 53.99
