@@ -1,0 +1,48 @@
+# § 156.805 UNSAFE STRUCTURES AND EQUIPMENT; CONDEMNATION AND CLOSING OF.
+
+(A) Condemnation. When a structure or part thereof is found by the Code Official to be unsafe, or when a structure or part thereof is found unfit for human occupancy or use, or is found unlawful, it shall be condemned pursuant to the provisions of this chapter and shall be placarded and vacated. If condition only involves one dwelling unit in structure; only that unit will be affected. It shall not be reoccupied without approval of the Code Official. Unsafe equipment which is determined by the Code Official to be repairable shall be placarded and immediately placed out of service. Illegal, unapproved or defective equipment which, is determined by the Code Official to be irreparable, shall be immediately confiscated and/or destroyed.
+
+(1) Unsafe structure. An unsafe premises is one in which all or part thereof is found to be dangerous to life, health, property, or the safety of the public or its occupants by not providing minimum safeguards for protection from fire or because it contains unsafe equipment or its is so damaged, decayed, dilapidated, structurally unsafe, or of such faulty construction or unstable foundation that partial or complete collapse is possible, or because of the existence of a public nuisance, as defined herein.
+
+(2) Unsafe equipment. Unsafe equipment includes any boiler, heating equipment, cooking equipment, elevator, moving stairway, electrical wiring or device, flammable liquid containers or other equipment on the premises or within the structure which is in disrepair or condition that is a hazard to life, health, property or safety of the public or occupants of the premises or structure, or is not approved for use by the Code Official.
+
+(3) Structure unfit for human occupancy. A structure is unfit for human occupancy or use whenever the Code Official finds that it is unsafe, unlawful, or because of the degree in which it lacks maintenance or is in disrepair, is unsanitary, vermin or rat infested, contains filth and contamination, or lacks ventilation, illumination, sanitary or heating facilities or other essential equipment required by this chapter, or because its location constitutes a hazard to its occupants or to the public.
+
+(4) Unlawful structure. An unlawful structure is one found in whole or in part to be occupied by more persons than, permitted under this chapter, or was erected, altered or occupied contrary to law.
+
+(B) Closing of vacant structures. If the structure or part thereof is vacant and open to unauthorized entry, the Code Official shall issue a notice to remedy the violation by instructing the owner of such premises to cover or secure each door, window or other opening that is located within ten feet of grade or accessible from grade by stairs or roofs within ten feet of grade. If condition only involves one dwelling unit in a structure, only that unit will be affected. Upon failure of the owner to remedy the violation in accordance with the notice, the Code Official shall issue a citation.
+
+(1) On a recommendation in writing from the appropriate Fire Districts, Louisville Metro Fire Department, Louisville Metro Police Department, Louisville Metro Public Health and Wellness Department or the assessment of the Code Official (in compliance with standards established in regulations as developed by the Code Official) that an emergency exists, the Code Official may take all necessary actions to abate the emergency including the boarding of a structure without prior notice to the owner. For emergency boardings, only clear boarding may be utilized unless circumstances warrant utilization of alternative methods as determined by the Code Official. An “emergency” exists for purposes herein when the boarding of the structure is necessary to protect and preserve the health, safety, or property of the owner, tenants, or the public. In addition, the Code Official, on his or her own motion may board a structure without prior notice to the owner when the structure has been ordered vacated pursuant to this chapter to protect and preserve the health, safety or property of the
+owner, tenants, or the public, or after service of a warrant executed pursuant to this chapter. The Code Official shall provide written notice to the owner and tenants of the structure of the execution of an order to board as soon as possible.
+
+(2) The Code Official may cause the utility service to be discontinued from a structure after it has been unoccupied for a period of six months and does not meet the vacant building maintenance standards and is not in the process of being rehabilitated as indicated by a valid building permit.
+
+(C) Clear boarding. Pursuant to KRS 65.8838, properties found by the Code Official to be at enhanced risk of illegal entry shall be considered an imminent danger and/or a serious threat to public health, safety, and welfare requiring immediate action. Such properties shall be required to utilize clear boarding to ensure non-entry of the property. Enhanced risk of illegal entry shall include the following instances:
+
+(1) Properties that are vacant and have been referred to the Department of Codes and Regulations for the abatement of property maintenance violations more than once within a 12-month period.
+
+(2) Properties that are vacant and have been determined to be a Distinct Fire Hazard pursuant to 815 KAR 10:060 Section 3 (4).
+
+(3) Vacant structures with a documented history of LMPD responses due to safety issues.
+
+(4) Properties that are vacant and actively on the Louisville Metro Annual Cut List.
+
+(D) Notice requirements of clear boarding. In addition to all requirements pertaining to the issuance of a citation found in § 32.283(C), notice of the requirements for clear boarding shall be posted in a conspicuous place on the premises. Whenever clear boarding is required, an owner shall be given the opportunity to appeal such determination to the Code Enforcement Board. Owners may challenge the requirement for clear boarding and/or the extent of the requirements. Such appeals shall be made within seven (7) days of the posting of the notice. The notice shall inform the property owner that Metro intends to clear board the property if the violation is unremedied or if no appeal is filed. The property owner shall be personally responsible for all final orders assessing civil fines for violations and for all charges, fees, and abatement costs incurred by Louisville Metro Government in connection with the enforcement of this section.
+
+(E) Condemnation Notice. Whenever the Code Official has condemned a structure or equipment under the provisions of this section, notice shall be posted in a conspicuous place in or about the structure affected by such notice and served on the owner or the person or persons responsible for the structure or equipment in accordance with this § 156.804. If the notice pertains to equipment, it shall also be placed on the condemned equipment and the notice shall be in the form prescribed in § 156.804.
+
+(F) Condemnation Placarding. Upon failure of the owner or person responsible to comply with the notice provisions within the time given, the Code Official shall post on the premises or on defective equipment a placard bearing the word “Condemned” and a statement of the penalties provided for occupying the premises, operating the equipment or removing the placard.
+
+(G) Placard removal. The Code Official shall remove the condemnation placard whenever the defect or defects upon which the condemnation and placarding action were based have been eliminated. Any person who defaces or removes a condemnation placard without the approval of the Code Official shall be subject to the penalties provided by this chapter.
+
+(H) Prohibited use. Any person who shall occupy a placarded premises or structure or part thereof, or shall use placarded equipment, and any owner or any person responsible for the premises who shall let anyone occupy a placarded premise shall be liable for the penalties provided by this chapter.
+
+(I) Retrieval of personal keepsakes. Subsection H above notwithstanding, the Code Official supervising a condemnation, clear boarding, or demolition shall, upon request of a resident of a structure impacted by a condemnation or demolition, work with such resident to determine whether and how the recovery of that resident’s Personal Keepsakes and Vital Documents within the structure might be attempted. The requesting resident shall provide the following:
+
+(1) Identification of the Personal Keepsakes and Vital Documents they hope to recover with as much detail as possible, including the size, weight, appearance, and presumed location within the structure.
+
+(2) Documentation that they legally occupied the property at the time the notice of condemnation or demolition was issued.
+
+(3) The requesting resident shall also sign a liability waiver releasing Louisville Metro Government, its employees, and agents from any harm to the resident and any damage to their Personal Keepsakes, Vital Documents, or other property which may occur in the recovery attempt.
+
+The Code Official supervising the condemnation or demolition shall have sole discretion to determine whether it is safe to make an attempt to recover some or any of the Personal Keepsakes and Vital Documents as well as the conditions of such attempt. (Jeff. Ord. 37-2002, adopted and effective 11-12-2002; Lou. Metro Am. Ord. No. 162-2004, approved 10-28-2004; Lou. Metro Am. Ord. No. 125-2007, approved 7-2-2007; Lou. Metro Am. Ord. No. 212-2024, approved 11-24- 2024; Lou. Metro Am. Ord. No. 106-2025, approved 8- 8-2025)
