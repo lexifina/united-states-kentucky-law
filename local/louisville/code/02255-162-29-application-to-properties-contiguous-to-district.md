@@ -1,0 +1,5 @@
+# § 162.29 APPLICATION TO PROPERTIES CONTIGUOUS TO DISTRICT.
+
+Pursuant to the Land Development Code, the Board of Zoning Adjustment may attach conditions in addition to those listed in connection with a particular use when granting Conditional Use Permits, if it finds that such conditions are necessary for the protection of surrounding persons, property or neighborhood values. This Metro Council finds that the application of the Guidelines to properties located outside the District but contiguous thereto is necessary to protect the properties and neighborhoods within the District. The Board of Zoning Adjustment is directed to apply the Guidelines to development activities undertaken upon properties contiguous to the District when Conditional Use Permits are required for such development activities. The Board of Zoning Adjustment is authorized to request the Committee to review such requests for Conditional Use Permits and to consider the recommendations of the Committee when establishing the conditions of such Conditional Use Permits.
+
+(1999 Lou. Code, § 158.22) (Lou. Ord. No. 157-1996, approved 8-15-1996; Lou. Metro Am. Ord. No. 265-2007, approved 11-26-2007)
