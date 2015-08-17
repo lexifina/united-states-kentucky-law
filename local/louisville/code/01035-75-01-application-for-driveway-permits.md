@@ -1,0 +1,7 @@
+# § 75.01 APPLICATION FOR DRIVEWAY PERMITS.
+
+(A) This section shall apply to all driveways abutting upon a street under the jurisdiction of the Louisville/Jefferson County Metro Government ("Metro Government").
+
+(B) No person, firm, partnership, corporation or other legal entity shall install or modify a driveway without first obtaining approval from Metro Government in accordance with this chapter. Plans drawn for any new driveway, or any modifications to an existing driveway shall be submitted to the Departments of Public Works and of Inspections, Permits, and Licenses ("IPL") for approval, except those for single-or two-family dwellings currently under construction in bonded subdivisions, which only require Department of IPL approval. Those plans shall show the site location and design of the proposed driveways and any other such information required by the Departments. This may include, but not be limited to: property boundaries; existing structures, location of all existing driveways on both sides of street and on adjacent properties; proposed driveway geometrics; pavement design; grades; and storm drainage. If the proposed or modified driveway is being located in conjunction with off-street parking or loading and unloading facilities, then the plans shall also show the parking and off-street loading or unloading areas.
+
+(1999 Lou. Code, § 78.01) (Lou. Ord. No. 101-1988, approved 4-15-1988; Lou. Ord. No. 0066, approved 5-24-2001; Lou. Metro Am. Ord. No. 194-2004, approved 12-28-2004; Lou. Metro Am. Ord. No. 129-2015, approved 8-17-2015)
