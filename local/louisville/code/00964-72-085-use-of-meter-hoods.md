@@ -1,0 +1,5 @@
+# § 72.085 USE OF METER HOODS.
+
+The Assistant Director of PARC is authorized to issue a permit for parking meter hoods to be used to cover parking meters temporarily as an aid to carrying on actual construction or maintenance work, civic functions, traffic control, or vending of wares pursuant to valid permit issued by authority of § 115.350. No person, firm or corporation shall be issued a permit for more than two parking meter hoods on any block as an aid to vending activity. In the event a properly permitted, hooded parking meter is occupied by an unauthorized vehicle, or otherwise inaccessible to the authorized permittee, the permittee may park at any alternative, non-hooded meter for the duration of the permit, § 72.083(C) notwithstanding.
+
+(1999 Lou. Code, § 75.38) (Lou. Ord. No. 394-1986, approved 12-30-1986; Lou. Am. Ord. No. 102-1987, approved 4-16-1987; Lou. Am. Ord. No. 207-1988, approved 7-29-1988; Lou. Am. Ord. No. 163-1998, approved 8-4-1998, effective 12-1-1998; Lou. Am. Ord. No. 0126-2001, approved 10-12-2001; Lou. Metro Am. Ord. No. 64-2005, approved 5-17-2005; Lou. Metro Am. Ord. No. 162-2019, approved 10-31-2019, effective 1-29-2020)
