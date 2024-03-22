@@ -1,0 +1,5 @@
+# § 115.563 SEVERABILITY.
+
+Each section and provision of this subchapter is hereby declared to be independent sections and provisions and, not withstanding any other evidence of legislative intent, it is hereby declared to be the controlling legislative intent that if any provision of said subchapter, or the application thereof to any person or business, is held to be invalid, the remaining sections or provisions and the application of such sections or provisions to any person or business other than those to which it is held invalid, shall not be affected thereby, and it is hereby declared that such sections and provisions would have been passed independently of such section or provision so known to be invalid. Additionally, should any license or permit procedure in this subchapter be deemed invalid, the substantive regulations, restrictions, and standards contained herein shall not be affected thereby.
+
+(Lou. Metro Ord. No. 50-2015, approved 4-29-2015, effective 6-28-2015; Lou. Metro Am. Ord. No. 44-2024, approved 3-22-2024)
