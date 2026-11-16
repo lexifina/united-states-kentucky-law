@@ -1,0 +1,11 @@
+# (A) NuLu Review Overlay District objective.
+
+(1) The NuLu Review Overlay District was created in 2015 to help enhance the appearance, sustainability, and economic vitality of the NuLu area - one of the community’s burgeoning mixed-use areas. The boundaries of the District are provided in Appendix H of this chapter. The District’s permit review process is administered by the Louisville Metro Office of Planning, with input from a citizen-review panel known as the NuLu Review Overlay District Committee, as prescribed by KRS 82.670. Within the Office of Planning, the Urban Design Administrator and staff administers, manages, and conducts the architectural review process.
+
+(2) The guidelines are not intended to discourage development or to dictate specific architectural design or style, but to encourage development that contributes to the overall design quality and sustainability of the District. The guidelines address construction and other external changes to buildings and properties located in the District.
+
+(3) They are intended to promote compatibility of new development with existing land use and design features, to enhance NuLu’s visual quality, to reinforce the area’s focus on sustainability, to preserve the area’s mixed-use character with a pedestrian friendly environment, and to strengthen the economic vitality of the area by encouraging new investment in business, residential, and commercial development in appropriate locations.
+
+(4) All development proposals within the District shall comply with applicable guidelines; however a proposal that does not conform to one or more specific guidelines may be approved if it is determined that the proposal is in conformance with the intent and objectives of the District. In the event a guideline is not met, the Urban Design Administrator or the Committee may impose a condition(s) of approval on a permit that mitigates the deficiency, such as a condition to exceed the minimum requirements of another guideline or to meet a guideline that is not mandatorily required.
+
+(5) The principles and guidelines of the District expand upon the requirements of the Land Development Code as necessary to achieve the objectives of these facets of urban design in recognition of a project’s specific location.
