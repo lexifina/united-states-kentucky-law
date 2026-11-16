@@ -1,0 +1,3 @@
+# (A) Definition. For the purpose of this section, the following definition shall apply unless the context clearly indicates or requires a different meaning.
+
+**MOPED.** A motorized bicycle whose frame design may include one or more horizontal crossbars supporting a fuel tank so long as it also has pedals, or a motorized bicycle with a step-through type frame which may or may not have pedals rated no more than two brake horsepower, a cylinder capacity not exceeding 50 cubic centimeters, an automatic transmission not requiring clutching or shifting by the operator after the drive system is engaged, and capable of a maximum speed of not more than 30 miles per hour.
