@@ -494,4 +494,4 @@ The author of a commit is the law that made the change, with an e-mail address t
 
 ## Limits
 
-Chapters whose dates or current variants cannot be resolved from the source are held, and chapters holding only repeal, renumbering or supersession notes are left out (see `REPRODUCE.md`). The Acts of the General Assembly, the Kentucky Administrative Regulations, and earlier or future wording are not included.
+Chapters whose dates or current variants cannot be resolved from the source are held, and chapters holding only repeal, renumbering or supersession notes are left out (see `REPRODUCE.md`). Since 2026-11-30 it also holds Acts of the General Assembly from 1998 (`session-laws/`) and the Kentucky Administrative Regulations (`administrative-code/`, `register/`); earlier or future wording of the statutes is not included.
